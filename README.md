@@ -1,10 +1,10 @@
-# 🛡️ AI Guard Dog Intern
+# AI Guard Dog Intern
 
 > **Autonomous DAO Treasury Protection & Intelligent Governance System**
 
 ---
 
-## 📋 Overview
+## Overview
 
 AI Guard Dog Intern is an advanced multi-agent intelligence system built to safeguard DAO treasuries on the Monad blockchain. By leveraging a **Tri-Agent Consensus Architecture**, the platform automates comprehensive due diligence—analyzing reputation, semantics, and human-aligned decision patterns—to assess proposal risk and execute automated on-chain voting.
 
@@ -12,7 +12,7 @@ The system directly addresses "Voter Fatigue" through a **Cognitive Augmentation
 
 ---
 
-## 🎯 The Challenge
+## The Challenge
 
 DAOs face critical operational bottlenecks:
 
@@ -22,26 +22,26 @@ DAOs face critical operational bottlenecks:
 
 ---
 
-## 🏗️ Architecture: Tri-Agent Intelligence Layer
+## Architecture: Tri-Agent Intelligence Layer
 
 Our system deploys three specialized AI agents working in parallel to cross-validate every proposal:
 
 
 
-#### 🔍 Agent 1: Reputation Sentinel
+#### Agent 1: Reputation Sentinel
 **Quantitative identity and behavioral analysis**
 
 * **Data Sources:** Wallet age, transaction history, DAO participation records, social graph (GitHub, X, Discord)
 * **Delivers:** `Reputation Score (0-100)`
 
-#### 📝 Agent 2: NLP Analyst
+#### Agent 2: NLP Analyst
 **Qualitative semantic content evaluation**
 
 * **Analyzes:** Proposal text, whitepapers, supporting documentation
 * **Detection Mechanisms:** Identifies linguistic patterns indicative of scams, vague commitments, or deliberately obfuscated logic
 * **Delivers:** `NLP Integrity Score (0-100)`
 
-#### ⚖️ Agent 3: Mediator (Human-Aligned Supervisor)
+#### Agent 3: Mediator (Human-Aligned Supervisor)
 **Weighted consensus and historical pattern matching**
 
 * **Input Processing:** Synthesizes outputs from Agent 1 and Agent 2
@@ -50,9 +50,9 @@ Our system deploys three specialized AI agents working in parallel to cross-vali
 
 ---
 
-## ⚙️ Core Modules
+## Core Modules
 
-### 🔐 Module A: Immutable Audit & Logging
+### Module A: Immutable Audit & Logging
 **Cryptographic transparency and traceability**
 
 * **Data Aggregation:** Compiles comprehensive reasoning logs from all three agents
@@ -63,9 +63,9 @@ Our system deploys three specialized AI agents working in parallel to cross-vali
 **Intelligent gating system with automated summarization**
 
 **Decision Logic:**
-* **🚫 Auto-Reject (80-100 Risk):** Immediate "No" vote / Block
-* **✅ Auto-Approve (0-19 Risk):** Immediate "Yes" vote
-* **⚠️ Mid-Range (20-79 Risk):** Route to Human Review Queue
+* ** Auto-Reject (80-100 Risk):** Immediate "No" vote / Block
+* ** Auto-Approve (0-19 Risk):** Immediate "Yes" vote
+* ** Mid-Range (20-79 Risk):** Route to Human Review Queue
 
 **Proposal Snapshot Feature:**  
 Mimics an intelligent document sidebar, transforming dense proposals into a structured synopsis:
@@ -89,13 +89,13 @@ Mimics an intelligent document sidebar, transforming dense proposals into a stru
 * **Optimization Guidance:** Provides actionable feedback to improve scores  
   *Example:* "Add technical architecture diagram to improve NLP Score"
 * **Classification System:**
-  1. ✅ **Likely Selected**
-  2. ⚠️ **Marked for Human Review**
-  3. ❌ **Likely Rejected**
+  1.  **Likely Selected**
+  2.  **Marked for Human Review**
+  3.  **Likely Rejected**
 
 ---
 
-## 🛠️ Technical Stack
+##  Technical Stack
 
 **Frontend**
 * React, Next.js, Tailwind CSS
@@ -111,7 +111,7 @@ Mimics an intelligent document sidebar, transforming dense proposals into a stru
 **Blockchain**
 * Solidity, Monad RPC, Ethers.js
 
-### 📜 Smart Contract Interfaces (VotingAgent.sol)
+### Smart Contract Interfaces (VotingAgent.sol)
 
 ```solidity
 delegate(address dao, uint256 amount)
@@ -129,7 +129,7 @@ logAudit(uint256 proposalId, string memory ipfsHash)
 
 ---
 
-## 📊 Success Metrics
+## Success Metrics
 
 * **Security:** >95% fraud detection rate via Agent consensus
 * **Efficiency:** 50% reduction in human review time through Proposal Snapshot summarization
@@ -138,9 +138,9 @@ logAudit(uint256 proposalId, string memory ipfsHash)
 
 ---
 
-## 🌐 Deployed Smart Contracts
+## Deployed Smart Contracts
 
-### 🚀 Monad Testnet (Production)
+### Monad Testnet (Production)
 
 **Network Details:** Monad Testnet | **Chain ID:** `10143` | **RPC:** `https://testnet-rpc.monad.xyz`
 
@@ -157,7 +157,7 @@ logAudit(uint256 proposalId, string memory ipfsHash)
 
 **Block Explorer:** [monad-testnet.socialscan.io](https://monad-testnet.socialscan.io)
 
-### 💻 Localhost (Development)
+### Localhost (Development)
 
 **Network Details:** Hardhat | **Chain ID:** `31337` | **RPC:** `http://127.0.0.1:8545`
 
@@ -168,10 +168,10 @@ logAudit(uint256 proposalId, string memory ipfsHash)
 | **MockToken** | `0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9` | Test governance token |
 | **DAOGovernor** | `0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9` | Governor implementation |
 
-> ⚠️ **Note:** Localhost contracts only exist when running `npx hardhat node`
+>  **Note:** Localhost contracts only exist when running `npx hardhat node`
 
 ---
 
-## 🚀 Live Deployment
+## Live Deployment
 
 **Frontend Application:** https://guard-cn4p55rao-ojhasanay-2913s-projects.vercel.app/
